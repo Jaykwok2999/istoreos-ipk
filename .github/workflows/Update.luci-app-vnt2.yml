@@ -31,7 +31,7 @@ jobs:
         retain_days: 1
         keep_minimum_runs: 0  
         
-    - name: Update.pushbot
+    - name: Update.luci-app-vnt2
       run: |
 
         rm -rf ./luci-app-vnt2
