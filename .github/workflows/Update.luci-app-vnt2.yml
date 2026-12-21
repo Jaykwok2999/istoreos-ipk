@@ -1,4 +1,4 @@
-name: 
+name: Update.luci-app-vnt2
 on: 
   repository_dispatch:
   workflow_dispatch:
@@ -31,7 +31,7 @@ jobs:
         retain_days: 1
         keep_minimum_runs: 0  
         
-    - name: Update.luci-app-vnt2
+    - name: Update.vnt2
       run: |
 
         rm -rf ./luci-app-vnt2
@@ -39,7 +39,7 @@ jobs:
         
          
         git clone --depth=1 https://github.com/kiddin9/op-packages.git -b main
-        mv ./luci-app-vnt2/luci-app-vnt2 ./luci-app-vnt2
+        mv ./luci-app-vnt2/luci-app-vnt2 ./luci-app-vnt2/
         rm -rf ./luci-app-vnt2
         
         
