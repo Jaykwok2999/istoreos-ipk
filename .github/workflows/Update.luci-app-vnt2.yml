@@ -38,9 +38,9 @@ jobs:
         
         
          
-        git clone --depth=1 https://github.com/kiddin9/op-packages.git -b main
-        mv ./luci-app-vnt2/luci-app-vnt2 ./luci-app-vnt2/
-        rm -rf ./luci-app-vnt2
+        git clone https://github.com/whzhni1/luci-app-vnt2.git ./tmp
+        mv ./tmp/* ./
+        rm -rf ./tmp
         
         
         
