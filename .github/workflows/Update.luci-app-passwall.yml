@@ -39,7 +39,7 @@ jobs:
         
          
         git clone --depth=1 https://github.com/kiddin9/op-packages.git -b main
-        mv ./openwrt-passwall/luci-app-passwall ./
+        mv ./openwrt-passwall/luci-app-passwall ./luci-app-passwall
         rm -rf ./openwrt-passwall
         
         
